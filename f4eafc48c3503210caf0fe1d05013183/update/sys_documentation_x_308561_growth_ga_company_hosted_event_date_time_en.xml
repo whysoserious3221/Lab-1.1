@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="date_time" label="Date time" language="en" table="x_308561_growth_ga_company_hosted_event">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>date_time</element>
+            <help/>
+            <hint/>
+            <label>Date time</label>
+            <language>en</language>
+            <name>x_308561_growth_ga_company_hosted_event</name>
+            <plural>Date times</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-25 07:38:31</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Date time</sys_name>
+            <sys_package display_value="Growth &amp;amp; Gatherings" source="x_308561_growth_ga">f4eafc48c3503210caf0fe1d05013183</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Growth &amp;amp; Gatherings">f4eafc48c3503210caf0fe1d05013183</sys_scope>
+            <sys_update_name>sys_documentation_x_308561_growth_ga_company_hosted_event_date_time_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-25 07:38:31</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

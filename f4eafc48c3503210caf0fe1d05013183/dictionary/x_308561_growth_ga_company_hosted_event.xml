@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="45ebf44cc3503210caf0fe1d050131c2" label="Company Hosted Event" max_length="40" name="x_308561_growth_ga_company_hosted_event" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="100" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Event Name" max_length="40" name="event_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Date time" max_length="40" name="date_time" type="glide_date_time"/>
+    </element>
+</database>
